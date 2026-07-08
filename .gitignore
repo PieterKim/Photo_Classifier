@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.tmp_tests/
+.venv/
+output/
+sample_photos/
